@@ -1,0 +1,16 @@
+Policy Number: AUTO-2026-1001
+Policyholder Name: Sujitha Parnapalli
+Effective Dates: 01-Jan-2026 to 31-Dec-2026
+Incident Date: 07-Jul-2026
+Incident Time: 09:35 AM
+Incident Location: Madhapur, Hyderabad
+Description: Vehicle bumper and left headlamp were damaged in a low-speed parking collision.
+Claimant: Sujitha Parnapalli
+Third Parties: Ravi Kumar
+Contact Details: sujitha@example.com, +91-90000-10001
+Asset Type: Car
+Asset ID: TS09AB1234
+Estimated Damage: 18000
+Claim Type: Auto
+Attachments: damage_photo.jpg, repair_quote.pdf
+Initial Estimate: 18000

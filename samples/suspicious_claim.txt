@@ -1,0 +1,16 @@
+Policy Number: AUTO-2026-9090
+Policyholder Name: Neha Sharma
+Effective Dates: 10-Jan-2026 to 09-Jan-2027
+Incident Date: 03-Jul-2026
+Incident Time: 11:50 PM
+Incident Location: Outer Ring Road, Hyderabad
+Description: Witness comments were inconsistent and the collision pattern appeared staged.
+Claimant: Neha Sharma
+Third Parties: Unknown sedan driver
+Contact Details: neha@example.com, +91-90000-30003
+Asset Type: SUV
+Asset ID: TS10CD9876
+Estimated Damage: 46000
+Claim Type: Auto
+Attachments: police_report.pdf, dashcam_clip.mp4
+Initial Estimate: 46000

@@ -1,0 +1,16 @@
+Policy Number: HLTH-2026-4455
+Policyholder Name: Arjun Mehta
+Effective Dates: 15-Feb-2026 to 14-Feb-2027
+Incident Date: 05-Jul-2026
+Incident Time: 07:10 PM
+Incident Location: Vijayawada, Andhra Pradesh
+Description: Claimant suffered a shoulder injury after slipping near the insured premises entrance.
+Claimant: Arjun Mehta
+Third Parties: Building security team
+Contact Details: arjun@example.com, +91-90000-20002
+Asset Type: Health policy
+Asset ID: MEMBER-7788
+Estimated Damage: 32000
+Claim Type: Injury
+Attachments: medical_report.pdf, hospital_bill.pdf
+Initial Estimate: 32000

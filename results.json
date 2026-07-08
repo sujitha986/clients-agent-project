@@ -1,0 +1,127 @@
+[
+  {
+    "file": "samples\\auto_fast_track.txt",
+    "analysis": {
+      "extractedFields": {
+        "policyNumber": "AUTO-2026-1001",
+        "policyholderName": "Sujitha Parnapalli",
+        "effectiveDates": "01-Jan-2026 to 31-Dec-2026",
+        "incidentDate": "07-Jul-2026",
+        "incidentTime": "09:35 AM",
+        "incidentLocation": "Madhapur, Hyderabad",
+        "incidentDescription": "Vehicle bumper and left headlamp were damaged in a low-speed parking collision",
+        "claimant": "Sujitha Parnapalli",
+        "thirdParties": [
+          "Ravi Kumar"
+        ],
+        "contactDetails": "sujitha@example.com, +91-90000-10001",
+        "assetType": "Car",
+        "assetId": "TS09AB1234",
+        "estimatedDamage": 18000.0,
+        "claimType": "Auto",
+        "attachments": [
+          "damage_photo.jpg",
+          "repair_quote.pdf"
+        ],
+        "initialEstimate": 18000.0
+      },
+      "missingFields": [],
+      "recommendedRoute": "Fast-track",
+      "reasoning": "Estimated damage is below 25000 and all mandatory fields are present."
+    }
+  },
+  {
+    "file": "samples\\injury_claim.txt",
+    "analysis": {
+      "extractedFields": {
+        "policyNumber": "HLTH-2026-4455",
+        "policyholderName": "Arjun Mehta",
+        "effectiveDates": "15-Feb-2026 to 14-Feb-2027",
+        "incidentDate": "05-Jul-2026",
+        "incidentTime": "07:10 PM",
+        "incidentLocation": "Vijayawada, Andhra Pradesh",
+        "incidentDescription": "Claimant suffered a shoulder injury after slipping near the insured premises entrance",
+        "claimant": "Arjun Mehta",
+        "thirdParties": [
+          "Building security team"
+        ],
+        "contactDetails": "arjun@example.com, +91-90000-20002",
+        "assetType": "Health policy",
+        "assetId": "MEMBER-7788",
+        "estimatedDamage": 32000.0,
+        "claimType": "Injury",
+        "attachments": [
+          "medical_report.pdf",
+          "hospital_bill.pdf"
+        ],
+        "initialEstimate": 32000.0
+      },
+      "missingFields": [],
+      "recommendedRoute": "Specialist Queue",
+      "reasoning": "The claim type is injury, which requires handling by a specialist queue."
+    }
+  },
+  {
+    "file": "samples\\missing_fields.txt",
+    "analysis": {
+      "extractedFields": {
+        "policyNumber": "HOME-2026-7788",
+        "policyholderName": "Kavya Rao",
+        "effectiveDates": "01-Mar-2026 to 28-Feb-2027",
+        "incidentDate": "06-Jul-2026",
+        "incidentTime": null,
+        "incidentLocation": "Gachibowli, Hyderabad",
+        "incidentDescription": "Water leakage damaged the kitchen ceiling and cabinets",
+        "claimant": "Kavya Rao",
+        "thirdParties": null,
+        "contactDetails": "kavya@example.com",
+        "assetType": "Apartment",
+        "assetId": "APT-19B",
+        "estimatedDamage": 22000.0,
+        "claimType": "Property",
+        "attachments": [
+          "ceiling_photo.jpg"
+        ],
+        "initialEstimate": null
+      },
+      "missingFields": [
+        "incidentTime",
+        "thirdParties",
+        "initialEstimate"
+      ],
+      "recommendedRoute": "Manual review",
+      "reasoning": "One or more mandatory fields are missing, so the claim requires human review before routing."
+    }
+  },
+  {
+    "file": "samples\\suspicious_claim.txt",
+    "analysis": {
+      "extractedFields": {
+        "policyNumber": "AUTO-2026-9090",
+        "policyholderName": "Neha Sharma",
+        "effectiveDates": "10-Jan-2026 to 09-Jan-2027",
+        "incidentDate": "03-Jul-2026",
+        "incidentTime": "11:50 PM",
+        "incidentLocation": "Outer Ring Road, Hyderabad",
+        "incidentDescription": "Witness comments were inconsistent and the collision pattern appeared staged",
+        "claimant": "Neha Sharma",
+        "thirdParties": [
+          "Unknown sedan driver"
+        ],
+        "contactDetails": "neha@example.com, +91-90000-30003",
+        "assetType": "SUV",
+        "assetId": "TS10CD9876",
+        "estimatedDamage": 46000.0,
+        "claimType": "Auto",
+        "attachments": [
+          "police_report.pdf",
+          "dashcam_clip.mp4"
+        ],
+        "initialEstimate": 46000.0
+      },
+      "missingFields": [],
+      "recommendedRoute": "Investigation Flag",
+      "reasoning": "The incident description contains suspicious keyword(s): inconsistent, staged."
+    }
+  }
+]

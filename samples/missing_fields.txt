@@ -1,0 +1,14 @@
+Policy Number: HOME-2026-7788
+Policyholder Name: Kavya Rao
+Effective Dates: 01-Mar-2026 to 28-Feb-2027
+Incident Date: 06-Jul-2026
+Incident Location: Gachibowli, Hyderabad
+Description: Water leakage damaged the kitchen ceiling and cabinets.
+Claimant: Kavya Rao
+Third Parties: No third parties 
+Contact Details: kavya@example.com
+Asset Type: Apartment
+Asset ID: APT-19B
+Estimated Damage: 22000
+Claim Type: Property
+Attachments: ceiling_photo.jpg
